@@ -1,2 +1,2 @@
-openai>=3.35.1
+openai>=3.66.0
 psutil>=7.2.2
